@@ -1,0 +1,3 @@
+if (a<=b && b<=c){
+cout << "a ir mazakais skaitlis"<<endl;
+}

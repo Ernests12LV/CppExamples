@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1702503768 source:c:\users\ernests desktop\documents\skola\lu\aupla\d\d6_uzd\queque\main.cpp
+	<iostream>
+	"program.h"
+
+1702503282 c:\users\ernests desktop\documents\skola\lu\aupla\d\d6_uzd\queque\include\program.h
+	<iostream>
+
+1702503681 source:c:\users\ernests desktop\documents\skola\lu\aupla\d\d6_uzd\queque\src\program.cpp
+	"program.h"
+

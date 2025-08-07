@@ -1,0 +1,32 @@
+#include<iostream>
+#include<fstream>
+using namespace std;
+int main()
+{
+  string fname;
+  string rin;
+
+  cout <<"Ievadiet faila vārdu: "<<endl;
+  getline(cin, fname);
+  fstream fin;
+  fin.open(fname.c_str(), ios::in);
+  if(!fin){cout << "Nav faila"<< endl; return 4;}
+
+  int reizes = 0;
+  getline(fin, rin);
+  while(fin)
+  {
+     for(int i=1 ;i<rin.length();i++)
+     {
+        if(rin[i] == '=' && rin[i-1] == '=') reizes++;
+        else if(rin[i] == '=' && rin[i-1] == '!') reizes++;
+        else if(rin[i] == '=' && rin[i-1] == '<') reizes++;
+        else if(rin[i] == '=' && rin[i-1] == '>') reizes++;
+     }
+     getline(fin, rin);
+  }
+  fin.close();
+  cout << "Dotajā teksta failā "<< fname
+      << " salīdzināšanas operatori (==, !=, <=, >=) ir sastopami "
+      << reizes <<" reizes"<< endl;
+}
